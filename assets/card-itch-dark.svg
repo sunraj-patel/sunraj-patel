@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="200" viewBox="0 0 580 200" font-family="'IBM Plex Mono','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace">
+<rect x="1" y="1" width="578" height="198" rx="14" fill="#1a1f1e" stroke="#2b3230" stroke-width="1.5"/>
+<rect x="1" y="1" width="6" height="198" rx="3" fill="#e07a52"/>
+<text x="30" y="40" font-size="12" font-weight="700" letter-spacing="2" fill="#e07a52">SYSTEMS · C++20</text>
+<text x="30" y="70" font-size="18" font-weight="700" fill="#ece7de">Nasdaq ITCH feed handler + order book</text>
+<text x="30" y="128" font-size="40" font-weight="700" letter-spacing="-1.5" fill="#ece7de">~165M/s</text>
+<text x="30" y="152" font-size="13" fill="#a3a69f">zero-copy parse, messages per second</text>
+<line x1="30" y1="168" x2="550" y2="168" stroke="#2b3230"/>
+<text x="30" y="187" font-size="12" fill="#a3a69f">268.7M-msg day · 0 invariant violations · 2.6× replay</text>
+<text x="550" y="40" font-size="16" text-anchor="end" fill="#a3a69f">↗</text>
+</svg>
