@@ -1,7 +1,5 @@
 <p align="center">
-  <a href="https://sunraj-patel.github.io">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Sunraj Patel: scientific ML, computational materials, ML systems" width="100%"></picture>
-  </a>
+  <a href="https://sunraj-patel.github.io"><img src="assets/header.svg" alt="Sunraj Patel: scientific ML, materials, ML systems" width="100%"></a>
 </p>
 
 <p align="center">
@@ -21,18 +19,14 @@ I'm a final-year B.Tech student in Materials Science and Engineering at **IIT Ka
 
 ### Featured work
 
-<p align="center">
-  <a href="https://doi.org/10.1088/1402-4896/aeb580"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pinn-dark.svg"><img src="assets/card-pinn-light.svg" alt="Physics-informed NN for crack-tip stresses" width="49%"></picture></a>
-  <a href="https://github.com/pytorch/pytorch/pulls?q=is%3Apr+author%3Asunraj-patel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pytorch-dark.svg"><img src="assets/card-pytorch-light.svg" alt="PyTorch pull requests" width="49%"></picture></a>
-</p>
-<p align="center">
-  <a href="https://sunraj-patel.github.io/#engineering"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-itch-dark.svg"><img src="assets/card-itch-light.svg" alt="Nasdaq ITCH feed handler and order book" width="49%"></picture></a>
-  <a href="https://github.com/sunraj-patel/GNN-Guided-High-Throughput-Screening"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gnn-dark.svg"><img src="assets/card-gnn-light.svg" alt="GNN screening checked against DFT" width="49%"></picture></a>
-</p>
-<p align="center">
-  <a href="https://github.com/sunraj-patel/ugp-psc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-leak-dark.svg"><img src="assets/card-leak-light.svg" alt="Leakage-aware perovskite ML" width="49%"></picture></a>
-  <a href="https://arxiv.org/abs/2611.00766"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-diff-dark.svg"><img src="assets/card-diff-light.svg" alt="Diffusion screening of ABX3 perovskites" width="49%"></picture></a>
-</p>
+| Project | Result |
+| :-- | :-- |
+| [**Physics-informed NN for crack-tip stresses**](https://doi.org/10.1088/1402-4896/aeb580) · *Physica Scripta* 2026 | Near-tip stress R² **0.90** vs 0.19 for a plain network |
+| [**PyTorch: MPS, Inductor, AOTAutograd**](https://github.com/pytorch/pytorch/pulls?q=is%3Apr+author%3Asunraj-patel) · 3 PRs | Fixes for silently wrong gradients and codegen bugs, with regression tests |
+| [**Nasdaq ITCH feed handler + order book**](https://sunraj-patel.github.io/#engineering) · C++20 | **~165M** msgs/s zero-copy parse; full 268.7M-message day, 0 invariant violations |
+| [**GNN screening, checked against DFT**](https://github.com/sunraj-patel/GNN-Guided-High-Throughput-Screening) · in preparation | Bulk modulus within 10% of DFT for **14 / 15** candidates |
+| [**Leakage-aware perovskite ML**](https://github.com/sunraj-patel/ugp-psc) | Test R² drops **0.63 → 0.42** once whole publications are held out |
+| [**Diffusion screening of ABX₃ perovskites**](https://arxiv.org/abs/2611.00766) · preprint | Bandgap-targeted composition generation |
 
 ### Toolbox
 
