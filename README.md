@@ -14,7 +14,7 @@
 I'm a final-year B.Tech student in Materials Science and Engineering at **IIT Kanpur**, with a minor in Machine Learning. I work on models that carry enough scientific structure to stay reliable outside their training data, and on the systems that run them.
 
 - **Research:** physics-informed neural networks, DFT, GNN screening checked against first principles, and leakage-aware evaluation.
-- **Open source:** three pull requests to **PyTorch**, across the MPS backend, the Inductor compiler and AOTAutograd.
+- **Open source:** three pull requests to **PyTorch** across AOTAutograd, the MPS backend and the Inductor compiler, one of them merged.
 - **Systems:** an LLM inference engine for Apple Silicon (paged KV cache, continuous batching, int4/int8), and a low-latency C++20 Nasdaq ITCH feed handler and order book (zero-copy, lock-free, about 165M messages/s).
 
 ### Featured work
@@ -22,9 +22,9 @@ I'm a final-year B.Tech student in Materials Science and Engineering at **IIT Ka
 | Project | Result |
 | :-- | :-- |
 | [**Physics-informed NN for crack-tip stresses**](https://doi.org/10.1088/1402-4896/aeb580) · *Physica Scripta* 2026 | Near-tip stress R² **0.90** vs 0.19 for a plain network |
-| [**LLM inference engine on Apple Silicon**](https://sunraj-patel.github.io/#engineering) · MLX + C++, AI-assisted build | 4-bit decode **220** tok/s (1 request) and **823** (8) on an M3 Pro; llama.cpp 196 / 485, mlx_lm 326 / 1494 |
-| [**PyTorch: MPS, Inductor, AOTAutograd**](https://github.com/pytorch/pytorch/pulls?q=is%3Apr+author%3Asunraj-patel) · 3 PRs | Fixes for silently wrong gradients and codegen bugs, with regression tests |
-| [**Nasdaq ITCH feed handler + order book**](https://sunraj-patel.github.io/#engineering) · C++20 | **~165M** msgs/s zero-copy parse; full 268.7M-message day, 0 invariant violations |
+| [**LLM inference engine on Apple Silicon**](https://sunraj-patel.github.io/work/engine.html) · MLX + C++, AI-assisted build | 4-bit decode **220** tok/s (1 request) and **823** (8) on an M3 Pro; llama.cpp 196 / 485, mlx_lm 326 / 1494 |
+| [**PyTorch: MPS, Inductor, AOTAutograd**](https://github.com/pytorch/pytorch/pulls?q=is%3Apr+author%3Asunraj-patel) · 1 merged, 2 open | Fixes for silently wrong gradients and codegen bugs, with regression tests; the AOTAutograd fix is merged |
+| [**Nasdaq ITCH feed handler + order book**](https://sunraj-patel.github.io/work/engine.html) · C++20 | **~165M** msgs/s zero-copy parse; full 268.7M-message day, 0 invariant violations |
 | [**GNN screening, checked against DFT**](https://github.com/sunraj-patel/GNN-Guided-High-Throughput-Screening) · in preparation | Bulk modulus within 10% of DFT for **14 / 15** candidates |
 | [**Leakage-aware perovskite ML**](https://github.com/sunraj-patel/ugp-psc) | Test R² drops **0.63 → 0.42** once whole publications are held out |
 | [**Diffusion screening of ABX₃ perovskites**](https://arxiv.org/abs/2611.00766) · preprint | Bandgap-targeted composition generation |
